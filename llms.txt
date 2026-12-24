@@ -1,20 +1,20 @@
 # Abderraouf-yt — GitHub Star Lists
 
-13 numbered lists, 266 repositories. Every starred repo is in exactly one list.
+13 numbered lists, 322 repositories. Every starred repo is in exactly one list.
 Machine-readable: https://raw.githubusercontent.com/Abderraouf-yt/star-lists/main/stars.json
 Human index: https://github.com/Abderraouf-yt/star-lists
 
 ## Lists
 - 00 · Build Candidates — product queue (6) — Product shortlist: starred repos shortlisted as candidates to become Findiacs products. Start here to pick what to build next. https://github.com/stars/Abderraouf-yt/lists/00-build-candidates-product-queue
-- 01 · Agent Skills & Harnesses (42) — Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability. https://github.com/stars/Abderraouf-yt/lists/01-agent-skills-harnesses
-- 02 · AI Agents, Frameworks & Memory (32) — Agent frameworks, orchestration, memory and context systems, LLM gateways. Use to design or wire the agent runtime. https://github.com/stars/Abderraouf-yt/lists/02-ai-agents-frameworks-memory
+- 01 · Agent Skills & Harnesses (47) — Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability. https://github.com/stars/Abderraouf-yt/lists/01-agent-skills-harnesses
+- 02 · AI Agents, Frameworks & Memory (37) — Agent frameworks, orchestration, memory and context systems, LLM gateways. Use to design or wire the agent runtime. https://github.com/stars/Abderraouf-yt/lists/02-ai-agents-frameworks-memory
 - 03 · Scraping, OCR & Data Extraction (8) — Web scraping, crawling, OCR, PDF/document extraction, domain and subdomain discovery. Use for data acquisition. https://github.com/stars/Abderraouf-yt/lists/03-scraping-ocr-data-extraction
-- 04 · MCP Servers & Integrations (22) — Model Context Protocol servers, clients, gateways and integration tooling. Use to connect agents to tools and APIs. https://github.com/stars/Abderraouf-yt/lists/04-mcp-servers-integrations
-- 05 · Automation & Workflows (4) — Workflow automation: n8n, Activepieces, template libraries and low-code pipelines. https://github.com/stars/Abderraouf-yt/lists/05-automation-workflows
-- 06 · Local AI & Models (15) — Local and offline AI: LLMs, voice/TTS, video models, inference runtimes and model tooling. https://github.com/stars/Abderraouf-yt/lists/06-local-ai-models
-- 07 · Web, Design & Media (17) — Web development, UI/design systems, static site generators, media and motion tools. https://github.com/stars/Abderraouf-yt/lists/07-web-design-media
-- 08 · Security, OSINT & Privacy (26) — Security, OSINT, pentesting, privacy and self-hosted alternatives. https://github.com/stars/Abderraouf-yt/lists/08-security-osint-privacy
+- 04 · MCP Servers & Integrations (29) — Model Context Protocol servers, clients, gateways and integration tooling. Use to connect agents to tools and APIs. https://github.com/stars/Abderraouf-yt/lists/04-mcp-servers-integrations
+- 05 · Automation & Workflows (6) — Workflow automation: n8n, Activepieces, template libraries and low-code pipelines. https://github.com/stars/Abderraouf-yt/lists/05-automation-workflows
+- 06 · Local AI & Models (17) — Local and offline AI: LLMs, voice/TTS, video models, inference runtimes and model tooling. https://github.com/stars/Abderraouf-yt/lists/06-local-ai-models
+- 07 · Web, Design & Media (28) — Web development, UI/design systems, static site generators, media and motion tools. https://github.com/stars/Abderraouf-yt/lists/07-web-design-media
+- 08 · Security, OSINT & Privacy (29) — Security, OSINT, pentesting, privacy and self-hosted alternatives. https://github.com/stars/Abderraouf-yt/lists/08-security-osint-privacy
 - 09 · Dev Tools, Learning & Architecture (33) — Developer tools, CLIs, learning resources, architecture and system-design references. https://github.com/stars/Abderraouf-yt/lists/09-dev-tools-learning-architecture
-- 10 · Business, SaaS & Monetization (19) — Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research. https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization
-- 11 · Algeria & Arabic Tech (16) — Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech
+- 10 · Business, SaaS & Monetization (32) — Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research. https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization
+- 11 · Algeria & Arabic Tech (24) — Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech
 - 12 · DZ-INTEL — Build Stack (26) — Build stack for dz-domain-intelligence: data acquisition, enrichment, delivery and go-to-market. https://github.com/stars/Abderraouf-yt/lists/12-dz-intel-build-stack
