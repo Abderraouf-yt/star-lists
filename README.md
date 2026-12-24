@@ -2,7 +2,7 @@
 
 Curated GitHub star lists, numbered and described so a **human or an AI agent** can pick the right repos fast.
 
-- **13 lists · 266 repositories · every starred repo is in exactly one list.**
+- **13 lists · 322 repositories · every starred repo is in exactly one list.**
 - Machine-readable index: [`stars.json`](stars.json) — same data as this page.
 - Short pointer for LLMs: [`llms.txt`](llms.txt).
 - Reorganised 2026-12-24. Each list's description says what goes in it and when to reach for it.
@@ -12,17 +12,17 @@ Curated GitHub star lists, numbered and described so a **human or an AI agent** 
 | # | List | Repos | What it is for |
 |---|---|---:|---|
 | 00 | [Build Candidates — product queue](https://github.com/stars/Abderraouf-yt/lists/00-build-candidates-product-queue) | 6 | Product shortlist: starred repos shortlisted as candidates to become Findiacs products. Start here to pick what to build next. |
-| 01 | [Agent Skills & Harnesses](https://github.com/stars/Abderraouf-yt/lists/01-agent-skills-harnesses) | 42 | Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability. |
-| 02 | [AI Agents, Frameworks & Memory](https://github.com/stars/Abderraouf-yt/lists/02-ai-agents-frameworks-memory) | 32 | Agent frameworks, orchestration, memory and context systems, LLM gateways. Use to design or wire the agent runtime. |
+| 01 | [Agent Skills & Harnesses](https://github.com/stars/Abderraouf-yt/lists/01-agent-skills-harnesses) | 47 | Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability. |
+| 02 | [AI Agents, Frameworks & Memory](https://github.com/stars/Abderraouf-yt/lists/02-ai-agents-frameworks-memory) | 37 | Agent frameworks, orchestration, memory and context systems, LLM gateways. Use to design or wire the agent runtime. |
 | 03 | [Scraping, OCR & Data Extraction](https://github.com/stars/Abderraouf-yt/lists/03-scraping-ocr-data-extraction) | 8 | Web scraping, crawling, OCR, PDF/document extraction, domain and subdomain discovery. Use for data acquisition. |
-| 04 | [MCP Servers & Integrations](https://github.com/stars/Abderraouf-yt/lists/04-mcp-servers-integrations) | 22 | Model Context Protocol servers, clients, gateways and integration tooling. Use to connect agents to tools and APIs. |
-| 05 | [Automation & Workflows](https://github.com/stars/Abderraouf-yt/lists/05-automation-workflows) | 4 | Workflow automation: n8n, Activepieces, template libraries and low-code pipelines. |
-| 06 | [Local AI & Models](https://github.com/stars/Abderraouf-yt/lists/06-local-ai-models) | 15 | Local and offline AI: LLMs, voice/TTS, video models, inference runtimes and model tooling. |
-| 07 | [Web, Design & Media](https://github.com/stars/Abderraouf-yt/lists/07-web-design-media) | 17 | Web development, UI/design systems, static site generators, media and motion tools. |
-| 08 | [Security, OSINT & Privacy](https://github.com/stars/Abderraouf-yt/lists/08-security-osint-privacy) | 26 | Security, OSINT, pentesting, privacy and self-hosted alternatives. |
+| 04 | [MCP Servers & Integrations](https://github.com/stars/Abderraouf-yt/lists/04-mcp-servers-integrations) | 29 | Model Context Protocol servers, clients, gateways and integration tooling. Use to connect agents to tools and APIs. |
+| 05 | [Automation & Workflows](https://github.com/stars/Abderraouf-yt/lists/05-automation-workflows) | 6 | Workflow automation: n8n, Activepieces, template libraries and low-code pipelines. |
+| 06 | [Local AI & Models](https://github.com/stars/Abderraouf-yt/lists/06-local-ai-models) | 17 | Local and offline AI: LLMs, voice/TTS, video models, inference runtimes and model tooling. |
+| 07 | [Web, Design & Media](https://github.com/stars/Abderraouf-yt/lists/07-web-design-media) | 28 | Web development, UI/design systems, static site generators, media and motion tools. |
+| 08 | [Security, OSINT & Privacy](https://github.com/stars/Abderraouf-yt/lists/08-security-osint-privacy) | 29 | Security, OSINT, pentesting, privacy and self-hosted alternatives. |
 | 09 | [Dev Tools, Learning & Architecture](https://github.com/stars/Abderraouf-yt/lists/09-dev-tools-learning-architecture) | 33 | Developer tools, CLIs, learning resources, architecture and system-design references. |
-| 10 | [Business, SaaS & Monetization](https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization) | 19 | Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research. |
-| 11 | [Algeria & Arabic Tech](https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech) | 16 | Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. |
+| 10 | [Business, SaaS & Monetization](https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization) | 32 | Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research. |
+| 11 | [Algeria & Arabic Tech](https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech) | 24 | Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. |
 | 12 | [DZ-INTEL — Build Stack](https://github.com/stars/Abderraouf-yt/lists/12-dz-intel-build-stack) | 26 | Build stack for dz-domain-intelligence: data acquisition, enrichment, delivery and go-to-market. |
 
 ## Rules of this taxonomy
@@ -47,7 +47,7 @@ List: [00-build-candidates-product-queue](https://github.com/stars/Abderraouf-yt
 - [timminator/VideOCR](https://github.com/timminator/VideOCR) — Extract hardcoded subtitles from videos via a simple GUI using machine learning. Supports 200+ languages.
 - [youssef509/Platinum-Drive](https://github.com/youssef509/Platinum-Drive) — Serverless file management platform built with Next.js, and PostgreSQL. Supports secure uploads, smart analytics, and re…
 
-### 01 · Agent Skills & Harnesses (42)
+### 01 · Agent Skills & Harnesses (47)
 
 _Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability._
 
@@ -79,11 +79,16 @@ List: [01-agent-skills-harnesses](https://github.com/stars/Abderraouf-yt/lists/0
 - [MengTo/Skills](https://github.com/MengTo/Skills) — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach …
 - [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) — Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Mod…
 - [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) — SwiftUI agent skill for Claude Code, Codex, and other AI tools.
+- [ChrisWiles/claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase) — Comprehensive Claude Code project configuration example with hooks, skills, agents, commands, and GitHub Actions workflo…
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) — Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf t…
 - [amaancoderx/npxskillui](https://github.com/amaancoderx/npxskillui) — 
 - [rohitg00/skillkit](https://github.com/rohitg00/skillkit) — Supercharge AI coding agents with portable skills. Install, translate & share skills across Claude Code, Cursor, Codex, …
+- [transilienceai/communitytools](https://github.com/transilienceai/communitytools) — Open-source Claude Code skills, agents, and slash commands for AI-powered penetration testing, bug bounty hunting, and s…
+- [griddynamics/rosetta](https://github.com/griddynamics/rosetta) — Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows an…
 - [jduncan-rva/skill-porter](https://github.com/jduncan-rva/skill-porter) — Universal tool to convert Claude Code skills to Gemini CLI extensions and vice versa
+- [harness/harness-skills](https://github.com/harness/harness-skills) — A collection of structured AI agent skills that   enable Claude Code, Cursor, GitHub Copilot, and   other AI coding assi…
 - [sevenreasons/promptcat](https://github.com/sevenreasons/promptcat) — A zero-dependency prompt manager/catalog/library in a single HTML file. Everything is stored locally in your browser. Me…
+- [fvadicamo/dev-agent-skills](https://github.com/fvadicamo/dev-agent-skills) — Claude Code skills plugin for Git, GitHub, and skill authoring workflows
 - [pbakaus/burn-after-login](https://github.com/pbakaus/burn-after-login) — Self-destructing skill to solve browser automation login pain.
 - [lawzava/megapowers](https://github.com/lawzava/megapowers) — Coding agents edit before they know the cause and say "done" without re-running the tests. A Claude Code and Codex plugi…
 - [Gnurpreet/promo-video-script-skill](https://github.com/Gnurpreet/promo-video-script-skill) — Share your product website and it makes a cool video script that you can use with Claude design
@@ -96,7 +101,7 @@ List: [01-agent-skills-harnesses](https://github.com/stars/Abderraouf-yt/lists/0
 - [Abderraouf-yt/NEXUS8___framework](https://github.com/Abderraouf-yt/NEXUS8___framework) — ai_sys_instruct_generator
 - [Abderraouf-yt/AI-Prompt-Enhancer.V0](https://github.com/Abderraouf-yt/AI-Prompt-Enhancer.V0) — A powerful meta-prompt that transforms simple ideas into professional, high-precision instructions for any LLM.
 
-### 02 · AI Agents, Frameworks & Memory (32)
+### 02 · AI Agents, Frameworks & Memory (37)
 
 _Agent frameworks, orchestration, memory and context systems, LLM gateways. Use to design or wire the agent runtime._
 
@@ -112,16 +117,21 @@ List: [02-ai-agents-frameworks-memory](https://github.com/stars/Abderraouf-yt/li
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) — Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95%…
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers…
+- [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) — Build resilient agents.
 - [agno-agi/agno](https://github.com/agno-agi/agno) — The proactive agent platform
 - [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) — The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practic…
+- [openai/openai-agents-python](https://github.com/openai/openai-agents-python) — A lightweight, powerful framework for multi-agent workflows
+- [huggingface/smolagents](https://github.com/huggingface/smolagents) — 🤗 smolagents: a barebones library for agents that think in code.
 - [simstudioai/sim](https://github.com/simstudioai/sim) — Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
 - [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code f…
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+- [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) — How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end…
 - [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) — Agent Zero AI framework
 - [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) — Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into stru…
 - [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) — "DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)"
 - [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) — Personal memory across agents
 - [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) — AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework
+- [cloudflare/agents](https://github.com/cloudflare/agents) — Build and deploy AI Agents on Cloudflare
 - [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops) — Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frame…
 - [composio-community/open-claude-cowork](https://github.com/composio-community/open-claude-cowork) — Open Source version of Claude Cowork with 500+ SaaS app integrations
 - [ovis-sh/ovis](https://github.com/ovis-sh/ovis) — Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your compute…
@@ -150,7 +160,7 @@ List: [03-scraping-ocr-data-extraction](https://github.com/stars/Abderraouf-yt/l
 - [ieasybooks/tahweel-rs](https://github.com/ieasybooks/tahweel-rs) — Convert PDFs and images into TXT, DOCX, and JSON with Google Drive OCR. A Rust rewrite of tahweel.
 - [Abderraouf-yt/Scrapling](https://github.com/Abderraouf-yt/Scrapling) — 🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl!
 
-### 04 · MCP Servers & Integrations (22)
+### 04 · MCP Servers & Integrations (29)
 
 _Model Context Protocol servers, clients, gateways and integration tooling. Use to connect agents to tools and APIs._
 
@@ -158,28 +168,35 @@ List: [04-mcp-servers-integrations](https://github.com/stars/Abderraouf-yt/lists
 
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — A collection of MCP servers.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Model Context Protocol Reference Servers
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — Playwright MCP server
 - [github/github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server
 - [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) — 🚀 The fast, Pythonic way to build MCP servers and clients.
+- [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) — The official Python SDK for Model Context Protocol servers and clients
+- [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) — The official TypeScript SDK for Model Context Protocol servers and clients
 - [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) — Deterministic testing tools for MCP servers
 - [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) — This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities
 - [idosal/git-mcp](https://github.com/idosal/git-mcp) — Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project
 - [jacob-bd/gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) — Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI a…
 - [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) — Official Notion MCP Server
 - [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) — Product specific Cloudflare MCP servers
+- [supabase/mcp](https://github.com/supabase/mcp) — Connect Supabase to your AI assistants
 - [samanhappy/mcphub](https://github.com/samanhappy/mcphub) — Self-hosted MCP gateway and control plane for connecting, controlling, and operating MCP servers.
 - [jamubc/gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) — MCP server that enables AI assistants to interact with agy CLI, leveraging Gemini's massive token window for large file …
 - [OpenAgentPlatform/Dive](https://github.com/OpenAgentPlatform/Dive) — Dive is an open-source MCP Host Desktop Application that seamlessly integrates with any LLMs supporting function calling…
 - [basementstudio/xmcp](https://github.com/basementstudio/xmcp) — The TypeScript MCP framework
 - [anaisbetts/mcp-youtube](https://github.com/anaisbetts/mcp-youtube) — A Model-Context Protocol Server for YouTube
+- [gemini-cli-extensions/stitch](https://github.com/gemini-cli-extensions/stitch) — The Stitch extension for Gemini CLI enables you to interact with the Stitch MCP server using natural language commands.
 - [sunriseapps/imagesorcery-mcp](https://github.com/sunriseapps/imagesorcery-mcp) — An MCP server providing tools for image processing operations
+- [cloudflare/playwright-mcp](https://github.com/cloudflare/playwright-mcp) — Playwright MCP fork that works with Cloudflare Browser Rendering
 - [universal-tool-calling-protocol/utcp-mcp](https://github.com/universal-tool-calling-protocol/utcp-mcp) — All-in-one MCP server that can connect your AI agents to any native endpoint, powered by UTCP
+- [Kargatharaakash/stitch-mcp](https://github.com/Kargatharaakash/stitch-mcp) — Universal MCP Server for Google Stitch. Connect AI agents to your UI designs.
 - [snyk/studio-mcp](https://github.com/snyk/studio-mcp) — 
 - [benjaminturc/qr-for-agent-api](https://github.com/benjaminturc/qr-for-agent-api) — QR-as-a-Service API for AI agents — 34 MCP tools, 11 QR types, dynamic links, scan analytics, webhooks, custom domains. …
 - [Abderraouf-yt/ollama-mcp-bridge](https://github.com/Abderraouf-yt/ollama-mcp-bridge) — Extend the Ollama API with dynamic AI tool integration from multiple MCP (Model Context Protocol) servers. Fully compati…
 - [Abderraouf-yt/xmcp_framework](https://github.com/Abderraouf-yt/xmcp_framework) — The TypeScript MCP framework
 - [Abderraouf-yt/21st.dev-mcp](https://github.com/Abderraouf-yt/21st.dev-mcp) — It's like v0 but in your Cursor/WindSurf/Cline. 21st dev Magic MCP server for working with your frontend like Magic
 
-### 05 · Automation & Workflows (4)
+### 05 · Automation & Workflows (6)
 
 _Workflow automation: n8n, Activepieces, template libraries and low-code pipelines._
 
@@ -188,14 +205,18 @@ List: [05-automation-workflows](https://github.com/stars/Abderraouf-yt/lists/05-
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host …
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) — 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive,…
 - [activepieces/activepieces](https://github.com/activepieces/activepieces) — AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI W…
+- [windmill-labs/windmill](https://github.com/windmill-labs/windmill) — Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Ai…
+- [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) — Trigger.dev – build and deploy durable AI agents and workflows
 - [Abderraouf-yt/DZ_Flowise](https://github.com/Abderraouf-yt/DZ_Flowise) — Build AI Agents, Visually
 
-### 06 · Local AI & Models (15)
+### 06 · Local AI & Models (17)
 
 _Local and offline AI: LLMs, voice/TTS, video models, inference runtimes and model tooling._
 
 List: [06-local-ai-models](https://github.com/stars/Abderraouf-yt/lists/06-local-ai-models)
 
+- [ollama/ollama](https://github.com/ollama/ollama) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) — LLM inference in C/C++
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictati…
 - [openai/whisper](https://github.com/openai/whisper) — Robust Speech Recognition via Large-Scale Weak Supervision
 - [karpathy/autoresearch](https://github.com/karpathy/autoresearch) — AI agents running research on single-GPU nanochat training automatically
@@ -212,7 +233,7 @@ List: [06-local-ai-models](https://github.com/stars/Abderraouf-yt/lists/06-local
 - [mfoud444/ollamafreeapi](https://github.com/mfoud444/ollamafreeapi) — OllamaFreeAPI: Free Distributed API for Ollama LLMs  Public gateway to our managed Ollama servers with: - Zero-configura…
 - [Kabanosk/whisper-website](https://github.com/Kabanosk/whisper-website) — Self-hosted web application, which can be used to convert audio to subtitles by OpenAI's Whisper model
 
-### 07 · Web, Design & Media (17)
+### 07 · Web, Design & Media (28)
 
 _Web development, UI/design systems, static site generators, media and motion tools._
 
@@ -220,23 +241,34 @@ List: [07-web-design-media](https://github.com/stars/Abderraouf-yt/lists/07-web-
 
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agen…
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) — Virtual whiteboard for sketching hand-drawn like diagrams
+- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize…
 - [supabase/supabase](https://github.com/supabase/supabase) — The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI ap…
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps,…
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studi…
+- [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) — Open Source realtime backend in 1 file
 - [mifi/lossless-cut](https://github.com/mifi/lossless-cut) — The swiss army knife of lossless video/audio editing
+- [directus/directus](https://github.com/directus/directus) — The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, i…
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI…
+- [refinedev/refine](https://github.com/refinedev/refine) — A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility.
+- [honojs/hono](https://github.com/honojs/hono) — Web framework built on Web Standards
+- [satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin) — Admin Dashboard UI built with Shadcn and Vite.
+- [tremorlabs/tremor-npm](https://github.com/tremorlabs/tremor-npm) — React components to build charts and dashboards
 - [markmap/markmap](https://github.com/markmap/markmap) — Build mindmaps with plain text
+- [ixartz/Next-js-Boilerplate](https://github.com/ixartz/Next-js-Boilerplate) — 🚀🎉📚 Nextjs Boilerplate and Starter with App Router and Page Router support, Tailwind CSS 4 and TypeScript ⚡️ Made with d…
 - [convex/convex-backend](https://github.com/convex/convex-backend) — The open-source reactive database for app developers
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — Cinematic launch films and motion design from code, directed by your coding agent.
 - [OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) — Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / …
+- [vercel/next-forge](https://github.com/vercel/next-forge) — Production-grade Turborepo template for Next.js apps.
+- [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) — ⛅️ Home to Wrangler, the CLI for Cloudflare Workers®
 - [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) — Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No…
+- [benavlabs/FastAPI-boilerplate](https://github.com/benavlabs/FastAPI-boilerplate) — An extendable async API using FastAPI, Pydantic V2, SQLAlchemy 2.0, PostgreSQL and Redis.
 - [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) — Motion-graphics skills for Claude Code and Codex.
 - [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) — An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
 - [whaleyxbt/claude-motion](https://github.com/whaleyxbt/claude-motion) — A motion design toolkit for coding agents.
 - [VoltAgent/official-design-md](https://github.com/VoltAgent/official-design-md) — Official DESIGN.md files published by companies themselves. First-party design systems that AI agents read to generate c…
 - [gera2ld/snapdrop](https://github.com/gera2ld/snapdrop) — A Progressive Web App for local file sharing
 
-### 08 · Security, OSINT & Privacy (26)
+### 08 · Security, OSINT & Privacy (29)
 
 _Security, OSINT, pentesting, privacy and self-hosted alternatives._
 
@@ -250,7 +282,10 @@ List: [08-security-osint-privacy](https://github.com/stars/Abderraouf-yt/lists/0
 - [storytold/craft-anything](https://github.com/storytold/craft-anything) — Craft Anything: understand how any software works, and craft your own.
 - [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) — Fully autonomous AI Agents system capable of performing complex penetration testing tasks
 - [lissy93/web-check](https://github.com/lissy93/web-check) — 🕵️‍♂️ All-in-one OSINT tool for analysing any website
+- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) — Find secrets with Gitleaks 🔑
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data…
+- [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) — Find, verify, and analyze leaked credentials
+- [semgrep/semgrep](https://github.com/semgrep/semgrep) — Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
 - [openwall/john](https://github.com/openwall/john) — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on…
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) — The recursive internet scanner for hackers. 🧡
 - [byt3bl33d3r/CrackMapExec](https://github.com/byt3bl33d3r/CrackMapExec) — A swiss army knife for pentesting networks
@@ -309,23 +344,36 @@ List: [09-dev-tools-learning-architecture](https://github.com/stars/Abderraouf-y
 - [rafa57600/anthracode-ai](https://github.com/rafa57600/anthracode-ai) — AnthraCode — AI coding assistant for the terminal. Windows + Linux. Install: npm i -g anthracode-ai
 - [ZakyTm/clie-ai-lrn](https://github.com/ZakyTm/clie-ai-lrn) — 
 
-### 10 · Business, SaaS & Monetization (19)
+### 10 · Business, SaaS & Monetization (32)
 
 _Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research._
 
 List: [10-business-saas-monetization](https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization)
 
+- [twentyhq/twenty](https://github.com/twentyhq/twenty) — The open alternative to Salesforce, designed for AI.
 - [odoo/odoo](https://github.com/odoo/odoo) — Odoo. Open Source Apps To Grow Your Business.
+- [calcom/cal.diy](https://github.com/calcom/cal.diy) — Scheduling infrastructure for absolutely everyone.
+- [frappe/erpnext](https://github.com/frappe/erpnext) — Free and Open Source Enterprise Resource Planning (ERP)
+- [medusajs/medusa](https://github.com/medusajs/medusa) — The world's most flexible commerce platform for agents and developers
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) — Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, age…
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) — Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from …
+- [nocobase/nocobase](https://github.com/nocobase/nocobase) — NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilitie…
 - [dubinc/dub.link](https://github.com/dubinc/dub.link) — The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast,…
+- [krayin/laravel-crm](https://github.com/krayin/laravel-crm) — Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.
 - [opf/openproject](https://github.com/opf/openproject) — OpenProject is the leading open source project management software for product, project and portfolio management. A powe…
+- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) — Free and Open Source ERP software
 - [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) — Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok…
 - [zaidmukaddam/scira](https://github.com/zaidmukaddam/scira) — Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine that helps you find information on the internet a…
 - [akaunting/akaunting](https://github.com/akaunting/akaunting) — Online Accounting Software
 - [antiwork/gumroad](https://github.com/antiwork/gumroad) — See what sticks
 - [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) — Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React
+- [crater-invoice-inc/crater](https://github.com/crater-invoice-inc/crater) — Open Source Invoicing Solution for Individuals & Businesses
+- [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) — Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invo…
+- [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) — 🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Au…
+- [boxyhq/saas-starter-kit](https://github.com/boxyhq/saas-starter-kit) — 🔥 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate 🚀
 - [shashankvemuri/Finance](https://github.com/shashankvemuri/Finance) — Python toolkit for quantitative finance: stock analysis, technical indicators, strategy backtesting, portfolio optimizat…
+- [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) — A self-hosted open source application for managing your invoices, clients and payments.
+- [apptension/saas-boilerplate](https://github.com/apptension/saas-boilerplate) — SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS. Fo…
 - [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) — Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tele…
 - [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) — 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, …
 - [Pythonation/smart-investor](https://github.com/Pythonation/smart-investor) — 
@@ -335,21 +383,29 @@ List: [10-business-saas-monetization](https://github.com/stars/Abderraouf-yt/lis
 - [Abderraouf-yt/Invio](https://github.com/Abderraouf-yt/Invio) — Self-hosted invoicing without the bloat.
 - [Abderraouf-yt/ai-marketing-skills](https://github.com/Abderraouf-yt/ai-marketing-skills) — Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation
 
-### 11 · Algeria & Arabic Tech (16)
+### 11 · Algeria & Arabic Tech (24)
 
 _Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools._
 
 List: [11-algeria-arabic-tech](https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech)
 
 - [Eqraatech/Software-Engineering-In-Arabic](https://github.com/Eqraatech/Software-Engineering-In-Arabic) — محتوى تقني متميز في مختلف مجالات هندسة البرمجيات عن طريق تبسيط المفاهيم البرمجية المعقدة بشكل سلس وباستخدام صور توضيحية …
+- [othmanus/algeria-cities](https://github.com/othmanus/algeria-cities) — The list of all Algerian provinces and cities according to the official division in different formats: csv, xlsx, php, j…
+- [bighadj22/Wocart](https://github.com/bighadj22/Wocart) — Wocart :The open-source, COD-first e-commerce platform for Algeria  built agentic-ready.
+- [alger-ia/dziribert](https://github.com/alger-ia/dziribert) — DziriBERT: a Pre-trained Language Model for the Algerian Dialect
 - [Pythonation/misba7](https://github.com/Pythonation/misba7) — مِصْبَاح هو إطار عمل منهجي ومُحكم لهندسة السياق (Context Engineering)، مصمم لتحويل نماذج الذكاء الاصطناعي من أدوات توليد…
 - [Pythonation/Mistral-Arabic-OCR-test](https://github.com/Pythonation/Mistral-Arabic-OCR-test) — A powerful Python toolkit using Mistral AI's OCR to accurately convert Arabic PDFs and images to text and editable docum…
+- [dzcode-io/dzcode.io](https://github.com/dzcode-io/dzcode.io) — Website for the Algerian open-source community.
 - [Pythonation/Context-Engineering-for-AI-Coding](https://github.com/Pythonation/Context-Engineering-for-AI-Coding) — إطار عمل لهندسة السياق (System Prompt) لتحويل مساعدات البرمجة بالذكاء الاصطناعي الفوضوية إلى مهندسي برمجيات منهجيين.
+- [algeriatech/awesome-algeria](https://github.com/algeriatech/awesome-algeria) — A curated list of awesome things and projects built by Algerian developpers.
+- [chemsallioua/Algeria69WilayaMap](https://github.com/chemsallioua/Algeria69WilayaMap) — An SVG of an updated Algeria map with 69 Wilayas
 - [Pythonation/red-pill-sys-prompt](https://github.com/Pythonation/red-pill-sys-prompt) — 
 - [Pythonation/advanced-search-prompt](https://github.com/Pythonation/advanced-search-prompt) — برومبت متقدم باللغة العربية يحول النماذج اللغوية إلى وكيل بحث متعدد الاستراتيجيات لجمع أحدث المعلومات والتحقق منها وتقدي…
+- [Chargily/chargily-pay-javascript](https://github.com/Chargily/chargily-pay-javascript) — JS Package of Chargily Pay™, the easiest and free way to integrate e-payment API through widespread payment methods in A…
 - [Pythonation/Maknon-Ai](https://github.com/Pythonation/Maknon-Ai) — 
 - [islam-re/Algeria-wilayas](https://github.com/islam-re/Algeria-wilayas) — Complete dataset of 69 Algerian wilayas and 1,541 communes per JOURNAL OFFICIEL N°25 / Law 26-06 (April 2026)  available…
 - [tareq-alomari/ArabicCompiler](https://github.com/tareq-alomari/ArabicCompiler) — مشروع لإنشاء "مترجم" (Compiler) مخصص لغة برمجة تستخدم  باللغة العربية.
+- [test-bit-sys/dz-sandbox](https://github.com/test-bit-sys/dz-sandbox) — Local deterministic sandbox simulating Algerian payment, courier, and banking APIs (Chargily Pay v2, SATIM, Yalidine, Ba…
 - [bahinapster/Wilaya-Of-Algeria](https://github.com/bahinapster/Wilaya-Of-Algeria) — a json array of all wilayas of Algeria, each object contains the code, latin name, arabic name, and position on the map
 - [hakimhassani97/algeria-wilayas-dairas-communes](https://github.com/hakimhassani97/algeria-wilayas-dairas-communes) — Complete Algeria administrative divisions dataset with all Wilayas, Daïras, and Communes in multiple developer-friendly …
 - [alMubarmij/Arabic-AI-Skills](https://github.com/alMubarmij/Arabic-AI-Skills) — مهارات للغة العربية لأدوات ووكلاء الذكاء الاصطناعي
