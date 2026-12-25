@@ -2,7 +2,7 @@
 
 Curated GitHub star lists, numbered and described so a **human or an AI agent** can pick the right repos fast.
 
-- **13 lists · 322 repositories · every starred repo is in exactly one list.**
+- **13 lists · 329 repositories · every starred repo is in exactly one list.**
 - Machine-readable index: [`stars.json`](stars.json) — same data as this page.
 - Short pointer for LLMs: [`llms.txt`](llms.txt).
 - Reorganised 2026-12-24. Each list's description says what goes in it and when to reach for it.
@@ -12,7 +12,7 @@ Curated GitHub star lists, numbered and described so a **human or an AI agent** 
 | # | List | Repos | What it is for |
 |---|---|---:|---|
 | 00 | [Build Candidates — product queue](https://github.com/stars/Abderraouf-yt/lists/00-build-candidates-product-queue) | 6 | Product shortlist: starred repos shortlisted as candidates to become Findiacs products. Start here to pick what to build next. |
-| 01 | [Agent Skills & Harnesses](https://github.com/stars/Abderraouf-yt/lists/01-agent-skills-harnesses) | 47 | Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability. |
+| 01 | [Agent Skills & Harnesses](https://github.com/stars/Abderraouf-yt/lists/01-agent-skills-harnesses) | 50 | Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability. |
 | 02 | [AI Agents, Frameworks & Memory](https://github.com/stars/Abderraouf-yt/lists/02-ai-agents-frameworks-memory) | 37 | Agent frameworks, orchestration, memory and context systems, LLM gateways. Use to design or wire the agent runtime. |
 | 03 | [Scraping, OCR & Data Extraction](https://github.com/stars/Abderraouf-yt/lists/03-scraping-ocr-data-extraction) | 8 | Web scraping, crawling, OCR, PDF/document extraction, domain and subdomain discovery. Use for data acquisition. |
 | 04 | [MCP Servers & Integrations](https://github.com/stars/Abderraouf-yt/lists/04-mcp-servers-integrations) | 29 | Model Context Protocol servers, clients, gateways and integration tooling. Use to connect agents to tools and APIs. |
@@ -22,7 +22,7 @@ Curated GitHub star lists, numbered and described so a **human or an AI agent** 
 | 08 | [Security, OSINT & Privacy](https://github.com/stars/Abderraouf-yt/lists/08-security-osint-privacy) | 29 | Security, OSINT, pentesting, privacy and self-hosted alternatives. |
 | 09 | [Dev Tools, Learning & Architecture](https://github.com/stars/Abderraouf-yt/lists/09-dev-tools-learning-architecture) | 33 | Developer tools, CLIs, learning resources, architecture and system-design references. |
 | 10 | [Business, SaaS & Monetization](https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization) | 32 | Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research. |
-| 11 | [Algeria & Arabic Tech](https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech) | 24 | Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. |
+| 11 | [Algeria & Arabic Tech](https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech) | 28 | Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. |
 | 12 | [DZ-INTEL — Build Stack](https://github.com/stars/Abderraouf-yt/lists/12-dz-intel-build-stack) | 26 | Build stack for dz-domain-intelligence: data acquisition, enrichment, delivery and go-to-market. |
 
 ## Rules of this taxonomy
@@ -47,7 +47,7 @@ List: [00-build-candidates-product-queue](https://github.com/stars/Abderraouf-yt
 - [timminator/VideOCR](https://github.com/timminator/VideOCR) — Extract hardcoded subtitles from videos via a simple GUI using machine learning. Supports 200+ languages.
 - [youssef509/Platinum-Drive](https://github.com/youssef509/Platinum-Drive) — Serverless file management platform built with Next.js, and PostgreSQL. Supports secure uploads, smart analytics, and re…
 
-### 01 · Agent Skills & Harnesses (47)
+### 01 · Agent Skills & Harnesses (50)
 
 _Agent skills, harnesses, prompt packs and skill tooling (Claude Code, Codex, Gemini CLI). Use to give a coding agent a new capability._
 
@@ -67,7 +67,7 @@ List: [01-agent-skills-harnesses](https://github.com/stars/Abderraouf-yt/lists/0
 - [openai/openai-cookbook](https://github.com/openai/openai-cookbook) — Examples and guides for using the OpenAI API
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) — A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. …
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, ag…
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, ag…
 - [vercel-labs/skills](https://github.com/vercel-labs/skills) — The open agent skills tool - npx skills
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — Vercel's official collection of agent skills
 - [coleam00/Archon](https://github.com/coleam00/Archon) — The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
@@ -83,9 +83,11 @@ List: [01-agent-skills-harnesses](https://github.com/stars/Abderraouf-yt/lists/0
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) — Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf t…
 - [amaancoderx/npxskillui](https://github.com/amaancoderx/npxskillui) — 
 - [rohitg00/skillkit](https://github.com/rohitg00/skillkit) — Supercharge AI coding agents with portable skills. Install, translate & share skills across Claude Code, Cursor, Codex, …
+- [leonardomso/rust-skills](https://github.com/leonardomso/rust-skills) — A collection of 265 rules across 26 categories that AI coding agents can use to write   idiomatic, fast, and safe Rust.
 - [transilienceai/communitytools](https://github.com/transilienceai/communitytools) — Open-source Claude Code skills, agents, and slash commands for AI-powered penetration testing, bug bounty hunting, and s…
 - [griddynamics/rosetta](https://github.com/griddynamics/rosetta) — Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows an…
 - [jduncan-rva/skill-porter](https://github.com/jduncan-rva/skill-porter) — Universal tool to convert Claude Code skills to Gemini CLI extensions and vice versa
+- [AgriciDaniel/prompting-master-brain](https://github.com/AgriciDaniel/prompting-master-brain) — Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration ch…
 - [harness/harness-skills](https://github.com/harness/harness-skills) — A collection of structured AI agent skills that   enable Claude Code, Cursor, GitHub Copilot, and   other AI coding assi…
 - [sevenreasons/promptcat](https://github.com/sevenreasons/promptcat) — A zero-dependency prompt manager/catalog/library in a single HTML file. Everything is stored locally in your browser. Me…
 - [fvadicamo/dev-agent-skills](https://github.com/fvadicamo/dev-agent-skills) — Claude Code skills plugin for Git, GitHub, and skill authoring workflows
@@ -93,6 +95,7 @@ List: [01-agent-skills-harnesses](https://github.com/stars/Abderraouf-yt/lists/0
 - [lawzava/megapowers](https://github.com/lawzava/megapowers) — Coding agents edit before they know the cause and say "done" without re-running the tests. A Claude Code and Codex plugi…
 - [Gnurpreet/promo-video-script-skill](https://github.com/Gnurpreet/promo-video-script-skill) — Share your product website and it makes a cool video script that you can use with Claude design
 - [endlessYoung/visual-architecture](https://github.com/endlessYoung/visual-architecture) — AI Skill that turns technical descriptions into verifiable HTML+SVG architecture diagrams — grill-me interview, design s…
+- [AgriciDaniel/rage-prompting](https://github.com/AgriciDaniel/rage-prompting) — Turn chaotic voice notes into testable AI prompts. Offline demo, portable skill and Obsidian brain.
 - [Abderraouf-yt/skill-app-onboarding-questionnaire](https://github.com/Abderraouf-yt/skill-app-onboarding-questionnaire) — AI skill that designs and builds high-converting questionnaire-style app onboarding flows — modelled    on proven conver…
 - [Abderraouf-yt/SEO-GEO-AGENT-Skills](https://github.com/Abderraouf-yt/SEO-GEO-AGENT-Skills) — 20 SEO & GEO skills for Claude Code, Cursor, Codex, and 35+ AI agents. Keyword research, content writing, technical audi…
 - [Abderraouf-yt/caveman](https://github.com/Abderraouf-yt/caveman) — 🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like caveman
@@ -243,8 +246,8 @@ List: [07-web-design-media](https://github.com/stars/Abderraouf-yt/lists/07-web-
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) — Virtual whiteboard for sketching hand-drawn like diagrams
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize…
 - [supabase/supabase](https://github.com/supabase/supabase) — The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI ap…
-- [nexu-io/open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps,…
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studi…
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps,…
 - [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) — Open Source realtime backend in 1 file
 - [mifi/lossless-cut](https://github.com/mifi/lossless-cut) — The swiss army knife of lossless video/audio editing
 - [directus/directus](https://github.com/directus/directus) — The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, i…
@@ -383,7 +386,7 @@ List: [10-business-saas-monetization](https://github.com/stars/Abderraouf-yt/lis
 - [Abderraouf-yt/Invio](https://github.com/Abderraouf-yt/Invio) — Self-hosted invoicing without the bloat.
 - [Abderraouf-yt/ai-marketing-skills](https://github.com/Abderraouf-yt/ai-marketing-skills) — Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation
 
-### 11 · Algeria & Arabic Tech (24)
+### 11 · Algeria & Arabic Tech (28)
 
 _Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools._
 
@@ -400,13 +403,17 @@ List: [11-algeria-arabic-tech](https://github.com/stars/Abderraouf-yt/lists/11-a
 - [algeriatech/awesome-algeria](https://github.com/algeriatech/awesome-algeria) — A curated list of awesome things and projects built by Algerian developpers.
 - [chemsallioua/Algeria69WilayaMap](https://github.com/chemsallioua/Algeria69WilayaMap) — An SVG of an updated Algeria map with 69 Wilayas
 - [Pythonation/red-pill-sys-prompt](https://github.com/Pythonation/red-pill-sys-prompt) — 
+- [dzcode-io/leblad](https://github.com/dzcode-io/leblad) — A JS library providing a list of Algerian administrative areas with many useful APIs.
+- [selance/madeinalgeria](https://github.com/selance/madeinalgeria) — A curated directory of open-source projects built by Algerian developers. Discover, star, and contribute. 🇩🇿
 - [Pythonation/advanced-search-prompt](https://github.com/Pythonation/advanced-search-prompt) — برومبت متقدم باللغة العربية يحول النماذج اللغوية إلى وكيل بحث متعدد الاستراتيجيات لجمع أحدث المعلومات والتحقق منها وتقدي…
 - [Chargily/chargily-pay-javascript](https://github.com/Chargily/chargily-pay-javascript) — JS Package of Chargily Pay™, the easiest and free way to integrate e-payment API through widespread payment methods in A…
 - [Pythonation/Maknon-Ai](https://github.com/Pythonation/Maknon-Ai) — 
 - [islam-re/Algeria-wilayas](https://github.com/islam-re/Algeria-wilayas) — Complete dataset of 69 Algerian wilayas and 1,541 communes per JOURNAL OFFICIEL N°25 / Law 26-06 (April 2026)  available…
 - [tareq-alomari/ArabicCompiler](https://github.com/tareq-alomari/ArabicCompiler) — مشروع لإنشاء "مترجم" (Compiler) مخصص لغة برمجة تستخدم  باللغة العربية.
 - [test-bit-sys/dz-sandbox](https://github.com/test-bit-sys/dz-sandbox) — Local deterministic sandbox simulating Algerian payment, courier, and banking APIs (Chargily Pay v2, SATIM, Yalidine, Ba…
+- [dzcode-io/kuliya](https://github.com/dzcode-io/kuliya) — Algeria's college hierarchy dataset as packages for different languages and platforms
 - [bahinapster/Wilaya-Of-Algeria](https://github.com/bahinapster/Wilaya-Of-Algeria) — a json array of all wilayas of Algeria, each object contains the code, latin name, arabic name, and position on the map
+- [DZOpenSource/open-datasets](https://github.com/DZOpenSource/open-datasets) — Algeria Open Datasets
 - [hakimhassani97/algeria-wilayas-dairas-communes](https://github.com/hakimhassani97/algeria-wilayas-dairas-communes) — Complete Algeria administrative divisions dataset with all Wilayas, Daïras, and Communes in multiple developer-friendly …
 - [alMubarmij/Arabic-AI-Skills](https://github.com/alMubarmij/Arabic-AI-Skills) — مهارات للغة العربية لأدوات ووكلاء الذكاء الاصطناعي
 - [ahmadslike/arabi-rtl-for-claude](https://github.com/ahmadslike/arabi-rtl-for-claude) — Chrome extension for Arabic RTL support in Claude AI
