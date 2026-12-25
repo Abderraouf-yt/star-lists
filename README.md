@@ -2,7 +2,7 @@
 
 Curated GitHub star lists, numbered and described so a **human or an AI agent** can pick the right repos fast.
 
-- **13 lists · 329 repositories · every starred repo is in exactly one list.**
+- **13 lists · 333 repositories · every starred repo is in exactly one list.**
 - Machine-readable index: [`stars.json`](stars.json) — same data as this page.
 - Short pointer for LLMs: [`llms.txt`](llms.txt).
 - Reorganised 2026-12-24. Each list's description says what goes in it and when to reach for it.
@@ -22,7 +22,7 @@ Curated GitHub star lists, numbered and described so a **human or an AI agent** 
 | 08 | [Security, OSINT & Privacy](https://github.com/stars/Abderraouf-yt/lists/08-security-osint-privacy) | 29 | Security, OSINT, pentesting, privacy and self-hosted alternatives. |
 | 09 | [Dev Tools, Learning & Architecture](https://github.com/stars/Abderraouf-yt/lists/09-dev-tools-learning-architecture) | 33 | Developer tools, CLIs, learning resources, architecture and system-design references. |
 | 10 | [Business, SaaS & Monetization](https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization) | 32 | Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research. |
-| 11 | [Algeria & Arabic Tech](https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech) | 28 | Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. |
+| 11 | [Algeria & Arabic Tech](https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech) | 32 | Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. |
 | 12 | [DZ-INTEL — Build Stack](https://github.com/stars/Abderraouf-yt/lists/12-dz-intel-build-stack) | 26 | Build stack for dz-domain-intelligence: data acquisition, enrichment, delivery and go-to-market. |
 
 ## Rules of this taxonomy
@@ -386,7 +386,7 @@ List: [10-business-saas-monetization](https://github.com/stars/Abderraouf-yt/lis
 - [Abderraouf-yt/Invio](https://github.com/Abderraouf-yt/Invio) — Self-hosted invoicing without the bloat.
 - [Abderraouf-yt/ai-marketing-skills](https://github.com/Abderraouf-yt/ai-marketing-skills) — Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation
 
-### 11 · Algeria & Arabic Tech (28)
+### 11 · Algeria & Arabic Tech (32)
 
 _Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools._
 
@@ -405,6 +405,7 @@ List: [11-algeria-arabic-tech](https://github.com/stars/Abderraouf-yt/lists/11-a
 - [Pythonation/red-pill-sys-prompt](https://github.com/Pythonation/red-pill-sys-prompt) — 
 - [dzcode-io/leblad](https://github.com/dzcode-io/leblad) — A JS library providing a list of Algerian administrative areas with many useful APIs.
 - [selance/madeinalgeria](https://github.com/selance/madeinalgeria) — A curated directory of open-source projects built by Algerian developers. Discover, star, and contribute. 🇩🇿
+- [yasserstudio/geoalgeria](https://github.com/yasserstudio/geoalgeria) — Open geographic data for Algeria: 69 wilayas, 1,541 communes and 80,000+ records on health, schools, transport, telecom,…
 - [Pythonation/advanced-search-prompt](https://github.com/Pythonation/advanced-search-prompt) — برومبت متقدم باللغة العربية يحول النماذج اللغوية إلى وكيل بحث متعدد الاستراتيجيات لجمع أحدث المعلومات والتحقق منها وتقدي…
 - [Chargily/chargily-pay-javascript](https://github.com/Chargily/chargily-pay-javascript) — JS Package of Chargily Pay™, the easiest and free way to integrate e-payment API through widespread payment methods in A…
 - [Pythonation/Maknon-Ai](https://github.com/Pythonation/Maknon-Ai) — 
@@ -412,6 +413,7 @@ List: [11-algeria-arabic-tech](https://github.com/stars/Abderraouf-yt/lists/11-a
 - [tareq-alomari/ArabicCompiler](https://github.com/tareq-alomari/ArabicCompiler) — مشروع لإنشاء "مترجم" (Compiler) مخصص لغة برمجة تستخدم  باللغة العربية.
 - [test-bit-sys/dz-sandbox](https://github.com/test-bit-sys/dz-sandbox) — Local deterministic sandbox simulating Algerian payment, courier, and banking APIs (Chargily Pay v2, SATIM, Yalidine, Ba…
 - [dzcode-io/kuliya](https://github.com/dzcode-io/kuliya) — Algeria's college hierarchy dataset as packages for different languages and platforms
+- [new-algeria/data-dz](https://github.com/new-algeria/data-dz) — 
 - [bahinapster/Wilaya-Of-Algeria](https://github.com/bahinapster/Wilaya-Of-Algeria) — a json array of all wilayas of Algeria, each object contains the code, latin name, arabic name, and position on the map
 - [DZOpenSource/open-datasets](https://github.com/DZOpenSource/open-datasets) — Algeria Open Datasets
 - [hakimhassani97/algeria-wilayas-dairas-communes](https://github.com/hakimhassani97/algeria-wilayas-dairas-communes) — Complete Algeria administrative divisions dataset with all Wilayas, Daïras, and Communes in multiple developer-friendly …
@@ -420,6 +422,8 @@ List: [11-algeria-arabic-tech](https://github.com/stars/Abderraouf-yt/lists/11-a
 - [Abderraouf-yt/algeria-wilayas-dairas-communes](https://github.com/Abderraouf-yt/algeria-wilayas-dairas-communes) — Complete Algeria administrative divisions dataset with all Wilayas, Daïras, and Communes in multiple developer-friendly …
 - [Abderraouf-yt/Arabic-AI-Skills](https://github.com/Abderraouf-yt/Arabic-AI-Skills) — مهارات للغة العربية لأدوات ووكلاء الذكاء الاصطناعي
 - [Abderraouf-yt/red-pill-sys-prompt](https://github.com/Abderraouf-yt/red-pill-sys-prompt) — 
+- [new-algeria/api-dz-backend](https://github.com/new-algeria/api-dz-backend) — Express js api project of api-dz service
+- [new-algeria/geomatics](https://github.com/new-algeria/geomatics) — 🌍 Analyses spatiales des données sur l'Algérie
 
 ### 12 · DZ-INTEL — Build Stack (26)
 
