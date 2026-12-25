@@ -1,6 +1,6 @@
 # Abderraouf-yt — GitHub Star Lists
 
-13 numbered lists, 329 repositories. Every starred repo is in exactly one list.
+13 numbered lists, 333 repositories. Every starred repo is in exactly one list.
 Machine-readable: https://raw.githubusercontent.com/Abderraouf-yt/star-lists/main/stars.json
 Human index: https://github.com/Abderraouf-yt/star-lists
 
@@ -16,5 +16,5 @@ Human index: https://github.com/Abderraouf-yt/star-lists
 - 08 · Security, OSINT & Privacy (29) — Security, OSINT, pentesting, privacy and self-hosted alternatives. https://github.com/stars/Abderraouf-yt/lists/08-security-osint-privacy
 - 09 · Dev Tools, Learning & Architecture (33) — Developer tools, CLIs, learning resources, architecture and system-design references. https://github.com/stars/Abderraouf-yt/lists/09-dev-tools-learning-architecture
 - 10 · Business, SaaS & Monetization (32) — Business, ERP/CRM, SaaS, marketing and sales skills, monetization and product research. https://github.com/stars/Abderraouf-yt/lists/10-business-saas-monetization
-- 11 · Algeria & Arabic Tech (28) — Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech
+- 11 · Algeria & Arabic Tech (32) — Algeria and Arabic tech: wilayas/communes datasets, Arabic NLP and prompts, regional tools. https://github.com/stars/Abderraouf-yt/lists/11-algeria-arabic-tech
 - 12 · DZ-INTEL — Build Stack (26) — Build stack for dz-domain-intelligence: data acquisition, enrichment, delivery and go-to-market. https://github.com/stars/Abderraouf-yt/lists/12-dz-intel-build-stack
